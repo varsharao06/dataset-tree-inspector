@@ -1,0 +1,58 @@
+{
+  "Decision tree": {
+    "bytes": 242880,
+    "files": 10,
+    "folders": 1,
+    "skipped": 0,
+    "types": {
+      "ipynb": 1,
+      "json": 1,
+      "md": 1,
+      "no_extension": 1,
+      "png": 2,
+      "py": 3,
+      "txt": 1
+    }
+  },
+  "Dense SIFT": {
+    "bytes": 11994,
+    "files": 7,
+    "folders": 1,
+    "skipped": 0,
+    "types": {
+      "json": 1,
+      "md": 1,
+      "no_extension": 1,
+      "py": 3,
+      "txt": 1
+    }
+  },
+  "LSTM": {
+    "bytes": 249989,
+    "files": 11,
+    "folders": 1,
+    "skipped": 0,
+    "types": {
+      "ipynb": 1,
+      "json": 1,
+      "md": 1,
+      "no_extension": 1,
+      "png": 2,
+      "py": 4,
+      "txt": 1
+    }
+  },
+  "Project collection": {
+    "bytes": 112948,
+    "files": 57,
+    "folders": 9,
+    "skipped": 0,
+    "types": {
+      "ipynb": 9,
+      "md": 10,
+      "no_extension": 9,
+      "py": 19,
+      "txt": 10
+    }
+  }
+}
