@@ -1,0 +1,6 @@
+*
+!/.gitignore
+!/README.md
+!/inventory.py
+!/test_inventory.py
+!/recorded.json
