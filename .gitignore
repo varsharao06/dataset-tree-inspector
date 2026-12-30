@@ -4,3 +4,7 @@
 !/inventory.py
 !/test_inventory.py
 !/recorded.json
+!/coverage_check.py
+!/test_coverage_check.py
+!/polyp_counts.json
+!/COVERAGE.md
