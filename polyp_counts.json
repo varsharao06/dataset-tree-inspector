@@ -1,0 +1,8 @@
+{
+  "positive_download_http_status": 404,
+  "printed_success": true,
+  "copied_files": {
+    "positive": 0,
+    "negative": 4275
+  }
+}
